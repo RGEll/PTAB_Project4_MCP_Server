@@ -1,0 +1,11 @@
+# Node
+mcp-server/node_modules
+mcp-server/dist
+
+# Python
+.venv
+__pycache__/
+*.pyc
+
+# MacOS cruft
+.DS_Store
